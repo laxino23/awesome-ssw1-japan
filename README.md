@@ -48,6 +48,7 @@ Full directory of all 11 industry web glossaries (660 public terms, 2,904 total 
 
 ## 3. Practical CBT Study Guides
 
+- [Japan SSW1 (Tokutei Ginou) Visa & Work Guide: Requirements, Exams & CBT Roadmap](https://msswps.cc/en/guides/ssw1-visa-japan-work-guide/)
 - [Prometric SSW1 & JFT-Basic Registration Pitfalls & ID Checklist](https://msswps.cc/en/guides/ssw1-prometric-registration-guide/)
 - [JFT-Basic vs. JLPT N4: Format, Scoring (200/250) & Timeline Choice](https://msswps.cc/en/guides/jft-basic-vs-jlpt-n4/)
 - [CBT Exam Interface Habits: Listening Replay Limits & Section Navigation](https://msswps.cc/en/guides/ssw1-cbt-exam-interface-guide/)
@@ -61,6 +62,7 @@ Full directory of all 11 industry web glossaries (660 public terms, 2,904 total 
 - **Official Building Cleaning Sample Questions (PDF)**: [JBMA Sample PDF](https://cdn.j-bma.or.jp/wp-content/uploads/2025/02/19161300/SSW%E8%A9%A6%E9%A8%93%E5%86%85%E5%AE%B9_%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB.pdf)
 - **Official Construction Sample Questions (PDF)**: [JAC Civil / Structure PDFs](https://jac-skill.or.jp/exam/files/tt_sample.pdf) · [Demo Site](https://jac-skill.mc-plus.jp/exam/trial/)
 - **Official Manufacturing Study Materials**: [JAIM Materials](https://www.jaim-skill.or.jp/exam/materials/)
+- **Free Interactive Online Mini-Quizzes (6 Subjects)**: [Mini-Quiz Hub](https://msswps.cc/en/quiz/) — [JFT-Basic](https://msswps.cc/en/quiz/jft-basic/) · [Caregiving](https://msswps.cc/en/quiz/caregiving/) · [Food Service](https://msswps.cc/en/quiz/food-service/) · [Food Manufacturing](https://msswps.cc/en/quiz/food-manufacturing/) · [Crop Farming](https://msswps.cc/en/quiz/agriculture-crop/) · [Lodging](https://msswps.cc/en/quiz/lodging/)
 - **Offline Desktop CBT Practice Client (11 Languages)**: [MSSWPS (特考通)](https://msswps.cc/en/) supports offline mock simulations, bilingual explanations, audio listening practice, and textbook page cross-references across macOS and Windows (`zh`, `zh-TW`, `ja`, `en`, `id`, `vi`, `th`, `lo`, `my`, `km`, `mn`).
 
 ---

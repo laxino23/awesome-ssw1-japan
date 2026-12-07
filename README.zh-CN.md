@@ -48,6 +48,7 @@
 
 ## 3. 备考与考场实操指南
 
+- [日本特定技能 1 号签证与赴日工作全攻略：报考条件、行业考试与模拟路线](https://msswps.cc/guides/ssw1-visa-japan-work-guide/)
 - [Prometric 官网报名注册、改期退费与证件核对指南](https://msswps.cc/guides/ssw1-prometric-registration-guide/)
 - [JFT-Basic 与 JLPT N4 怎么选：含 200/250 分合格标准与考期对比](https://msswps.cc/guides/jft-basic-vs-jlpt-n4/)
 - [特定技能 CBT 考场界面踩坑提醒（听力单次播放与跨节锁定）](https://msswps.cc/guides/ssw1-cbt-exam-interface-guide/)
@@ -61,4 +62,5 @@
 - **楼宇清洁官方样题 PDF**：[JBMA 样题](https://cdn.j-bma.or.jp/wp-content/uploads/2025/02/19161300/SSW%E8%A9%A6%E9%A8%93%E5%86%85%E5%AE%B9_%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB.pdf)
 - **建筑官方样题与 CBT 试用**：[JAC 土木样题 PDF](https://jac-skill.or.jp/exam/files/tt_sample.pdf) · [官方体验版](https://jac-skill.mc-plus.jp/exam/trial/)
 - **工业产品制造官方学习资料**：[JAIM 教材页](https://www.jaim-skill.or.jp/exam/materials/)
+- **免费在线互动小测（热门 6 科）**：[在线小测总入口](https://msswps.cc/quiz/) — [JFT-Basic](https://msswps.cc/quiz/jft-basic/) · [介护](https://msswps.cc/quiz/caregiving/) · [外食业](https://msswps.cc/quiz/food-service/) · [饮食料品制造](https://msswps.cc/quiz/food-manufacturing/) · [耕种农业](https://msswps.cc/quiz/agriculture-crop/) · [宿泊业](https://msswps.cc/quiz/lodging/)
 - **离线桌面 CBT 备考软件（11 语言支持）**：[特考通 MSSWPS](https://msswps.cc/) 支持 macOS 与 Windows，在断网环境下做模拟演练、练听力、看中文解析并翻查对应教材页码。

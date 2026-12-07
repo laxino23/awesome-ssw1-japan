@@ -48,6 +48,7 @@
 
 ## 3. 実戦向けCBT受験ガイド
 
+- [特定技能1号ビザ・日本就労完全ガイド：取得要件・試験ルート・CBT模擬対策](https://msswps.cc/ja/guides/ssw1-visa-japan-work-guide/)
 - [プロメトリック申込・本人確認・日時変更の注意点](https://msswps.cc/ja/guides/ssw1-prometric-registration-guide/)
 - [JFT-Basic と JLPT N4 の違いと選び方（200/250点基準）](https://msswps.cc/ja/guides/jft-basic-vs-jlpt-n4/)
 - [CBT試験画面の注意点（リスニング1回再生・セクション間の戻り制限など）](https://msswps.cc/ja/guides/ssw1-cbt-exam-interface-guide/)
@@ -61,4 +62,5 @@
 - **ビルクリーニング サンプル問題PDF**: [全国ビルメンテナンス協会 PDF](https://cdn.j-bma.or.jp/wp-content/uploads/2025/02/19161300/SSW%E8%A9%A6%E9%A8%93%E5%86%85%E5%AE%B9_%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB.pdf)
 - **建設 サンプル問題**: [JAC 土木サンプルPDF](https://jac-skill.or.jp/exam/files/tt_sample.pdf)・[CBT体験サイト](https://jac-skill.mc-plus.jp/exam/trial/)
 - **工業製品製造業 学習教材**: [JAIM 教材一覧](https://www.jaim-skill.or.jp/exam/materials/)
+- **無料オンラインミニテスト（主要6科目）**: [ミニテスト一覧](https://msswps.cc/ja/quiz/) — [JFT-Basic](https://msswps.cc/ja/quiz/jft-basic/)・[介護](https://msswps.cc/ja/quiz/caregiving/)・[外食業](https://msswps.cc/ja/quiz/food-service/)・[飲食料品製造](https://msswps.cc/ja/quiz/food-manufacturing/)・[耕種農業](https://msswps.cc/ja/quiz/agriculture-crop/)・[宿泊](https://msswps.cc/ja/quiz/lodging/)
 - **オフラインCBT模擬演習ソフト（11言語対応）**: [特考通 MSSWPS](https://msswps.cc/ja/)（macOS / Windows 対応。分野別の模擬演習、音声リスニング、多言語解説、公式教材ページ参照をオフラインで利用できます）
